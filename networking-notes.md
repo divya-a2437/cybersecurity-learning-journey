@@ -20,9 +20,11 @@ A computer network is a collection of interconnected devices that communicate an
 
 ## 4. Practical Networking Commands
 
-- `ipconfig` – Displays network configuration.
-- `ping` – Tests network reachability.
-- `nslookup` – Queries DNS information.
+- `ipconfig` : Displays network configuration.
+- `ping` : Tests network reachability.
+- `nslookup` : Queries DNS information.
+
+---
 
 # Day 2 — IP Addressing
 
@@ -90,10 +92,68 @@ DNS translates domain names into IP addresses.
 
 ## 9. Windows Practical Commands
 
-- ipconfig: Displays IP configuration.
+- `ipconfig`: Displays IP configuration.
 
-- ipconfig /all: Displays detailed network information.
+- `ipconfig /all`: Displays detailed network information.
 
-- route print: Displays routing information.
+- `route print`: Displays routing information.
 
-- arp -a: Displays the ARP cache.
+- `arp -a` : Displays the ARP cache.
+
+---
+
+# Networking Fundamentals — Day 3
+
+## MAC Address
+
+- A MAC address is a hardware-level identifier associated with a network interface.
+
+- Usually 48 bits.
+
+- Written in hexadecimal.
+
+- Used for communication on a local network.
+
+## IP Address vs MAC Address
+
+- IP address: Logical network address.
+
+- MAC address: Local network interface identifier.
+
+- IP addresses help route traffic between networks.
+
+- MAC addresses help deliver frames within a local network.
+
+## ARP
+
+ARP stands for Address Resolution Protocol.
+
+It helps discover the MAC address associated with a local IPv4 address.
+
+Basic process:
+
+1. Check ARP cache.
+
+2. Broadcast an ARP request if needed.
+
+3. Receive an ARP reply.
+
+4. Store the IP-to-MAC mapping.
+
+## DNS
+
+DNS stands for Domain Name System.
+
+It translates domain names into IP addresses so devices can locate servers.
+
+Example: google.com
+
+DNS is important in cybersecurity because DNS logs can help analysts investigate unusual domain lookups.
+
+## Practical Commands
+
+`getmac` : Displays MAC addresses.
+
+`arp -a` : Displays the ARP cache.
+
+`nslookup google.com` : Performs a DNS lookup.

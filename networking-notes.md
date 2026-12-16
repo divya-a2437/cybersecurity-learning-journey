@@ -157,3 +157,72 @@ DNS is important in cybersecurity because DNS logs can help analysts investigate
 `arp -a` : Displays the ARP cache.
 
 `nslookup google.com` : Performs a DNS lookup.
+
+------ 
+
+# Networking Fundamentals — Day 4
+
+## TCP
+
+TCP stands for Transmission Control Protocol.
+
+- Connection-oriented.
+- Provides reliable and ordered data delivery.
+- Uses acknowledgements and retransmissions.
+- Establishes connections using a three-way handshake.
+
+### TCP Three-Way Handshake
+
+1. SYN
+2. SYN-ACK
+3. ACK
+
+## UDP
+
+UDP stands for User Datagram Protocol.
+
+- Connectionless.
+- Does not guarantee delivery or ordering.
+- Has lower protocol overhead.
+- Used in real-time communication, gaming and DNS.
+
+## TCP vs UDP
+
+- TCP prioritises reliable, ordered delivery.
+- UDP provides connectionless communication with lower overhead.
+
+## HTTP and HTTPS
+
+HTTP stands for Hypertext Transfer Protocol.
+
+HTTPS is HTTP protected using TLS.
+
+HTTPS provides:
+- Encryption
+- Authentication
+- Integrity
+
+Common ports:
+- HTTP: 80
+- HTTPS: 443
+
+## Network Ports
+
+A port identifies a service or application endpoint on a device.
+
+Important ports:
+- 22: SSH
+- 25: SMTP
+- 53: DNS
+- 80: HTTP
+- 443: HTTPS
+- 3389: RDP
+
+## Practical Windows Commands
+
+- `netstat -ano` : Displays network connections and process IDs.
+- `netstat -an` : Displays network connections and listening ports.
+- `nslookup google.com` : Performs DNS lookup.
+- `ping google.com` : Tests basic network reachability.
+- `ipconfig /all` : Displays detailed network configuration.
+

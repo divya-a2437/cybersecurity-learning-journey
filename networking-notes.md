@@ -26,7 +26,7 @@ A computer network is a collection of interconnected devices that communicate an
 
 ---
 
-# Day 2 — IP Addressing
+# Day 2 - IP Addressing
 
 ## 1. IP Address
 
@@ -102,7 +102,7 @@ DNS translates domain names into IP addresses.
 
 ---
 
-# Networking Fundamentals — Day 3
+# Networking Fundamentals - Day 3
 
 ## MAC Address
 
@@ -160,7 +160,7 @@ DNS is important in cybersecurity because DNS logs can help analysts investigate
 
 ------ 
 
-# Networking Fundamentals — Day 4
+# Networking Fundamentals - Day 4
 
 ## TCP
 
@@ -226,3 +226,57 @@ Important ports:
 - `ping google.com` : Tests basic network reachability.
 - `ipconfig /all` : Displays detailed network configuration.
 
+-----
+
+# Networking Fundamentals - Day 5
+
+## OSI Model
+
+OSI stands for Open Systems Interconnection.
+
+It contains seven layers:
+
+1. Physical - Transmits bits through a physical or wireless medium.
+2. Data Link - Local communication using frames and MAC addresses.
+3. Network - Logical addressing and routing using IP.
+4. Transport - End-to-end communication using TCP and UDP.
+5. Session - Manages communication sessions.
+6. Presentation - Handles data representation, encryption and compression.
+7. Application - Provides network services to applications.
+
+## TCP/IP Model
+
+The TCP/IP model is commonly represented using four layers:
+
+1. Application - HTTP, DNS, SMTP, SSH.
+2. Transport - TCP and UDP.
+3. Internet - IP and routing.
+4. Network Access - Ethernet and Wi-Fi.
+
+## Encapsulation and Decapsulation
+
+Encapsulation:
+- Data moves down the sender's network layers.
+- Each layer adds relevant protocol information.
+- Data is prepared for transmission.
+
+Decapsulation:
+- The receiver processes the protocol information.
+- Data moves up the network layers.
+- The original application data is recovered.
+
+## Network Devices
+
+- Hub - Layer 1.
+- Switch - Layer 2.
+- Router - Layer 3.
+- Firewall - Filters network traffic.
+- Network cable - Layer 1.
+
+## Troubleshooting Commands
+
+- `ipconfig /all` - Detailed network configuration.
+- `ping 127.0.0.1` - Tests local TCP/IP loopback.
+- `ping YOUR_GATEWAY_IP` - Tests gateway reachability.
+- `nslookup google.com` - Tests DNS resolution.
+- `route print` - Displays the routing table.

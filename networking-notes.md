@@ -280,3 +280,83 @@ Decapsulation:
 - `ping YOUR_GATEWAY_IP` - Tests gateway reachability.
 - `nslookup google.com` - Tests DNS resolution.
 - `route print` - Displays the routing table.
+
+-----
+
+# Linux Fundamentals -  Day 6
+
+## What is Linux?
+
+Linux is an open-source operating system kernel. Linux distributions combine it with software to create complete operating systems.
+
+Popular distributions:
+- Ubuntu
+- Kali Linux
+- Debian
+- Fedora
+
+## Linux File System
+
+- `/` - Root directory.
+- `/home` - Users' personal directories.
+- `/root` - Root user's home directory.
+- `/etc` - Configuration files.
+- `/var` - Variable data and logs.
+- `/tmp` - Temporary files.
+- `/bin` - Essential commands.
+- `/usr` - Applications and shared resources.
+- `/dev` - Device files.
+
+## Basic Linux Commands
+
+- `pwd` - Displays current directory.
+- `ls` - Lists files and directories.
+- `ls -la` - Displays hidden files and detailed information.
+- `cd` -  Changes directory.
+- `cd ..` - Moves one directory up.
+- `mkdir` - Creates a directory.
+- `touch` - Creates an empty file.
+- `cat` - Displays file contents.
+- `clear` - Clears terminal.
+- `whoami` - Displays current username.
+- `date` - Displays date and time.
+
+## File Management
+
+- `cp` - Copies files.
+- `mv` - Moves or renames files.
+- `rm` - Removes files.
+- `rmdir` - Removes empty directories.
+
+## Linux Permissions
+
+Three basic permissions:
+- Read (r) = 4
+- Write (w) = 2
+- Execute (x) = 1
+
+Permission categories:
+- User (u)
+- Group (g)
+- Others (o)
+
+Examples:
+- 755 - Owner has full permissions; group and others can read and execute.
+- 644 - Owner can read and write; group and others can read.
+
+Useful commands:
+- `ls -l` - Displays file permissions.
+- `chmod 644 notes.txt` - Changes file permissions.
+
+## Windows Linux Environment
+
+WSL stands for Windows Subsystem for Linux.
+
+It allows Linux distributions such as Ubuntu to run on Windows.
+
+Useful Windows commands:
+- `wsl --status`
+- `wsl --list --verbose`
+- `wsl -d Ubuntu`
+
+

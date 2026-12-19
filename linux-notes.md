@@ -1,4 +1,4 @@
- Linux Fundamentals -  Day 6
+# Linux Fundamentals -  Day 6
 
 ## What is Linux?
 

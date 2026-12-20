@@ -1,4 +1,4 @@
- Linux Fundamentals -  Day 6
+# Linux Fundamentals -  Day 6
 
 ## What is Linux?
 
@@ -155,6 +155,7 @@ Understanding Linux users, permissions and processes helps in:
 - Monitoring running processes.
 - Identifying unusual system activity.
 - Performing basic system administration.
+<<<<<<< HEAD
 
 ------
 
@@ -226,3 +227,5 @@ Linux networking commands help in:
 - Viewing listening services.
 - Troubleshooting network issues.
 - Monitoring network activity.
+=======
+>>>>>>> eb4d2d0f01b5be8edc19491513bd44a441147871

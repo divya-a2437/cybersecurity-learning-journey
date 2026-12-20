@@ -155,3 +155,74 @@ Understanding Linux users, permissions and processes helps in:
 - Monitoring running processes.
 - Identifying unusual system activity.
 - Performing basic system administration.
+
+------
+
+# Linux Fundamentals - Day 8
+
+## Linux Networking
+
+Linux provides commands to check network interfaces, IP addresses, routes and network connections.
+
+## Network Interfaces
+
+A network interface connects a computer to a network.
+
+Examples:
+- `eth0` - Ethernet interface.
+- `wlan0` - Wireless interface.
+- `lo` - Loopback interface.
+
+Useful commands:
+- `ip addr` - Displays network interfaces and IP addresses.
+- `ip link` - Displays network interface information.
+- `ip -br addr` - Displays interfaces in a shorter format.
+
+## IP Routing
+
+Routing decides where network traffic should go.
+
+- Routing table - Contains information about available network routes.
+- Default route - Route used when no more specific route is available.
+- Default gateway - Device that forwards traffic to other networks.
+
+Useful commands:
+- `ip route` - Displays the routing table.
+- `ip route show default` - Displays the default route.
+
+## Network Connections
+
+A socket is an endpoint used for network communication.
+
+Useful commands:
+- `ss -tuln` - Displays listening TCP and UDP sockets.
+- `ss -t` - Displays TCP sockets.
+- `ss -u` - Displays UDP sockets.
+- `ss -l` - Displays listening sockets.
+- `ss -a` - Displays all sockets.
+
+## Curl Command
+
+`curl` is a command-line tool used to communicate with websites and APIs.
+
+Useful commands:
+- `curl https://example.com` - Displays the website response.
+- `curl -I https://example.com` - Displays HTTP response headers.
+- `curl -L https://example.com` - Follows redirects.
+
+## Important Terms
+
+- Network Interface - Point through which a computer connects to a network.
+- Socket - Endpoint used for network communication.
+- Listening Port - Port waiting for incoming connections.
+- Routing Table - Contains information used to forward network traffic.
+- HTTP Headers - Provide information about an HTTP request or response.
+
+## Cybersecurity Importance
+
+Linux networking commands help in:
+- Checking network configuration.
+- Understanding network communication.
+- Viewing listening services.
+- Troubleshooting network issues.
+- Monitoring network activity.

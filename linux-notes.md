@@ -229,15 +229,15 @@ Linux networking commands help in:
 
 ---
 
-#Linux Fundamentals - Day 9
+# Linux Fundamentals - Day 9
 
-##Network Connectivity
+## Network Connectivity
 
 Network connectivity refers to the ability of devices to communicate over a network.
 
 Useful command:
 
-- "ping -c 4 example.com" - Sends four packets to test connectivity.
+- `ping -c 4 example.com` - Sends four packets to test connectivity.
 
 ###Important terms:
 
@@ -245,40 +245,40 @@ Useful command:
 - Latency - Time taken for data to travel and return.
 - Packet Loss - Packets that do not successfully reach their destination or return.
 
-##DNS Lookup
+## DNS Lookup
 
 DNS converts domain names into IP addresses.
 
 Useful commands:
 
-- "getent hosts example.com" - Checks system name resolution.
-- "nslookup example.com" - Performs a DNS lookup.
+- `getent hosts example.com` - Checks system name resolution.
+- `nslookup example.com` - Performs a DNS lookup.
 
-##Network Tracing
+## Network Tracing
 
 Traceroute tools display the intermediate network hops between a source and destination.
 
-###Useful commands:
+### Useful commands:
 
-- "tracepath example.com" - Displays the network path.
-- "traceroute example.com" - Traces the route to a destination.
+- `tracepath example.com` - Displays the network path.
+- `traceroute example.com` - Traces the route to a destination.
 
-###Important terms:
+### Important terms:
 
 - Hop - A step through a network router.
 - TTL (Time To Live) - Limits how many router hops a packet can pass through.
 - Traceroute - A tool used to identify the network path to a destination.
 
-##Downloading Files
+## Downloading Files
 
-"wget" is a command-line utility used to download files from the internet.
+`wget` is a command-line utility used to download files from the internet.
 
-###Useful commands:
+### Useful commands:
 
-- "wget https://example.com" - Downloads a resource.
-- "wget -O example.html https://example.com" - Downloads a resource with a specified filename.
+- `wget https://example.com` - Downloads a resource.
+- `wget -O example.html https://example.com` - Downloads a resource with a specified filename.
 
-##Cybersecurity Importance
+## Cybersecurity Importance
 
 These commands help in:
 
@@ -288,3 +288,51 @@ These commands help in:
 - Identifying latency and packet loss.
 - Downloading resources from trusted websites.
 
+---
+
+# Linux Fundamentals - Day 10
+
+## Package Management
+
+Package management is used to install, update, remove and manage software in Linux.
+
+Ubuntu uses APT (Advanced Package Tool) for package management.
+
+## Linux Repositories
+
+A repository is a server or location that stores software packages.
+
+Linux downloads software from configured repositories.
+
+## APT Commands
+
+- `sudo apt update` - Updates the package information list.
+- `sudo apt upgrade` - Upgrades installed packages.
+- `sudo apt install package-name` - Installs a package.
+- `sudo apt remove package-name` - Removes a package.
+- `apt search package-name` - Searches for a package.
+- `apt show package-name` - Displays package information.
+- `apt list --upgradable` - Lists packages with available upgrades.
+
+## Package Dependencies
+
+Dependencies are additional packages or libraries required by software to work properly.
+
+APT automatically handles most required dependencies during installation.
+
+## DPKG
+
+DPKG is a low-level Debian package management tool.
+
+Useful commands:
+- `dpkg -l` - Lists installed packages.
+- `dpkg -s package-name` - Displays package information.
+
+## Cybersecurity Importance
+
+Package management helps in:
+- Keeping software updated.
+- Fixing known vulnerabilities.
+- Managing installed applications.
+- Removing unnecessary software.
+- Maintaining system security.

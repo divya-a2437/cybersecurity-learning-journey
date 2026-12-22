@@ -229,54 +229,62 @@ Linux networking commands help in:
 
 ---
 
-# Linux Fundamentals - Day 9
+#Linux Fundamentals - Day 9
 
-## Network Connectivity
+##Network Connectivity
 
 Network connectivity refers to the ability of devices to communicate over a network.
 
 Useful command:
-- `ping -c 4 example.com` - Sends four packets to test connectivity.
 
-Important terms:
+- "ping -c 4 example.com" - Sends four packets to test connectivity.
+
+###Important terms:
+
 - Packet - A small unit of data transmitted over a network.
 - Latency - Time taken for data to travel and return.
 - Packet Loss - Packets that do not successfully reach their destination or return.
 
-## DNS Lookup
+##DNS Lookup
 
 DNS converts domain names into IP addresses.
 
 Useful commands:
-- `getent hosts example.com` - Checks system name resolution.
-- `nslookup example.com` - Performs a DNS lookup.
 
-## Network Tracing
+- "getent hosts example.com" - Checks system name resolution.
+- "nslookup example.com" - Performs a DNS lookup.
+
+##Network Tracing
 
 Traceroute tools display the intermediate network hops between a source and destination.
 
-Useful commands:
-- `tracepath example.com` - Displays the network path.
-- `traceroute example.com` - Traces the route to a destination.
+###Useful commands:
 
-Important terms:
+- "tracepath example.com" - Displays the network path.
+- "traceroute example.com" - Traces the route to a destination.
+
+###Important terms:
+
 - Hop - A step through a network router.
 - TTL (Time To Live) - Limits how many router hops a packet can pass through.
 - Traceroute - A tool used to identify the network path to a destination.
 
-## Downloading Files
+##Downloading Files
 
-`wget` is a command-line utility used to download files from the internet.
+"wget" is a command-line utility used to download files from the internet.
 
-Useful commands:
-- `wget https://example.com` - Downloads a resource.
-- `wget -O example.html https://example.com` - Downloads a resource with a specified filename.
+###Useful commands:
 
-## Cybersecurity Importance
+- "wget https://example.com" - Downloads a resource.
+- "wget -O example.html https://example.com" - Downloads a resource with a specified filename.
+
+##Cybersecurity Importance
 
 These commands help in:
+
 - Testing network connectivity.
 - Troubleshooting DNS problems.
 - Understanding network paths.
 - Identifying latency and packet loss.
 - Downloading resources from trusted websites.
+

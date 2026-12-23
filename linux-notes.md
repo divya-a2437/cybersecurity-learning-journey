@@ -336,3 +336,59 @@ Package management helps in:
 - Managing installed applications.
 - Removing unnecessary software.
 - Maintaining system security.
+
+---
+
+# Linux Fundamentals - Day 11
+
+## Text Processing
+
+Text processing means searching, filtering, counting and organising text inside files.
+
+## Important Commands
+
+- `grep "word" file` - Searches for a word in a file.
+- `grep -i "word" file` - Searches without case sensitivity.
+- `grep -n "word" file` - Shows matching lines with line numbers.
+- `grep -c "word" file` - Counts matching lines.
+- `head file` - Displays the first 10 lines.
+- `head -n 5 file` - Displays the first 5 lines.
+- `tail file` - Displays the last 10 lines.
+- `tail -n 5 file` - Displays the last 5 lines.
+- `less file` - Reads a file page by page.
+- `wc file` - Counts lines, words and bytes.
+- `wc -l file` - Counts lines.
+- `sort file` - Sorts lines alphabetically.
+- `uniq file` - Removes consecutive duplicate lines.
+- `sort file | uniq -c` - Counts repeated lines.
+- `find . -name "*.txt"` - Finds text files in the current directory.
+
+## Linux Logs
+
+Logs are records of events happening on a system or application.
+
+Common log locations and files:
+
+- `/var/log` - Directory containing system logs.
+- `syslog` - General system messages.
+- `auth.log` - Authentication-related events.
+- `apt/history.log` - Package installation and removal history.
+- `dpkg.log` - Package management activity.
+
+## Pipe Operator
+
+The pipe symbol (`|`) passes the output of one command as input to another command.
+
+Example:
+
+`sort app.log | uniq -c`
+
+## Cybersecurity Importance
+
+Logs help in:
+
+- Identifying errors and warnings.
+- Investigating unusual activity.
+- Checking authentication events.
+- Troubleshooting system problems.
+- Understanding what happened on a system.

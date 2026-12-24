@@ -392,3 +392,82 @@ Logs help in:
 - Checking authentication events.
 - Troubleshooting system problems.
 - Understanding what happened on a system.
+
+---
+
+# Linux Fundamentals - Day 12
+
+## What is Bash?
+
+Bash stands for Bourne Again Shell.
+
+It is a command-line shell used in Linux to execute commands.
+
+## Shell Scripting
+
+Shell scripting means writing multiple commands inside a file and executing them together.
+
+- Bash scripts commonly use the `.sh` extension.
+- Scripts help automate repetitive tasks.
+- `#!/bin/bash` is called the shebang. It specifies Bash as the interpreter.
+
+## Basic Commands
+
+- `echo` - Displays text.
+- `read` - Takes input from the user.
+- `chmod +x file.sh` - Adds execute permission.
+- `./file.sh` - Runs a script from the current directory.
+
+## Variables
+
+Variables store information that can be reused.
+
+Example:
+
+`name="Divya"`
+
+- `$name` - Accesses the variable's value.
+- Don't use spaces around `=` when assigning variables.
+
+## If-Else Conditions
+
+Conditions allow scripts to make decisions.
+
+- `if` - Starts a condition.
+- `then` - Runs when the condition is true.
+- `else` - Runs when the condition is false.
+- `fi` - Ends the condition.
+
+Comparison operators:
+
+- `-eq` - Equal to.
+- `-ne` - Not equal to.
+- `-gt` - Greater than.
+- `-lt` - Less than.
+
+## Loops
+
+Loops repeat commands.
+
+- `for` loop - Repeats for each item in a list.
+- `while` loop - Repeats while a condition is true.
+- `done` - Ends a loop.
+
+## Arithmetic
+
+`$(( ))` is used for arithmetic operations.
+
+Example:
+
+`count=$((count + 1))`
+
+## Cybersecurity Importance
+
+Bash scripting helps with:
+
+- Automating repetitive tasks.
+- Collecting system information.
+- Searching and processing logs.
+- Performing routine system checks.
+
+---

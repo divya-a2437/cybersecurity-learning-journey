@@ -471,3 +471,71 @@ Bash scripting helps with:
 - Performing routine system checks.
 
 ---
+
+# Linux Fundamentals - Day 13
+
+## Environment Variables
+
+Environment variables store information used by the shell and programs.
+
+Common environment variables:
+
+- `$HOME` - User's home directory.
+- `$USER` - Current username.
+- `$PATH` - Directories searched for executable commands.
+- `$SHELL` - Default login shell.
+- `$PWD` - Current working directory.
+- `$LANG` - Language and locale settings.
+
+Useful commands:
+
+- `printenv` - Displays environment variables.
+- `printenv HOME` - Displays a specific environment variable.
+- `echo "$HOME"` - Displays the value of a variable.
+
+## Local vs Environment Variables
+
+- Normal shell variables are available in the current shell.
+- `export variable=value` makes a variable available to child processes.
+
+## PATH
+
+PATH is an environment variable containing directories where Linux searches for executable commands.
+
+Useful commands:
+
+- `echo "$PATH"` - Displays PATH.
+- `echo "$PATH" | tr ':' '\n'` - Displays each PATH directory on a separate line.
+- `which ls` - Shows the location of a command.
+- `command -v python3` - Shows how the shell finds a command.
+
+## Bash Functions
+
+Functions are reusable blocks of commands.
+
+Example:
+
+`greet() { echo "Hello"; }`
+
+- Functions reduce repeated code.
+- `$1` - First argument.
+- `$2` - Second argument.
+- `$@` - All arguments.
+
+## Exit Status
+
+Exit status tells whether a command executed successfully.
+
+- `0` - Usually means success.
+- Non-zero - Usually means an error or failure.
+- `$?` - Stores the exit status of the previous command.
+
+## Cybersecurity Importance
+
+These concepts help in:
+
+- Understanding system configuration.
+- Inspecting command locations.
+- Writing reusable scripts.
+- Automating system checks.
+- Identifying command failures.
